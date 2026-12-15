@@ -62,6 +62,24 @@ Il est recommandé de mettre à jour votre site web de cours au moins une fois p
 
 Des composantes supplémentaires ont été développées par Pierre-Olivier Brillant. Vous pouvez vous référer à la section [Wiki](https://github.com/departement-info-cem/depinfo-gabarit/wiki) de ce repository, ou vous adresser directement à lui pour en savoir plus.
 
+### Raccourcis Markdown dans `web/docs`
+
+Pour surligner du texte dans une phrase, utilisez `:highlight[texte]`. Ajoutez `{color=tip}` pour choisir une couleur de la palette (`note`, `tip`, `info`, `caution` ou `danger`) ou une couleur CSS.
+
+```md
+Cliquez sur :highlight[Exécuter]{color=tip} pour lancer le script.
+```
+
+Pour afficher une fenêtre de console, ajoutez `console` après le langage du bloc. Utilisez `text` pour désactiver la coloration syntaxique. Mettez les titres avec espaces entre guillemets.
+
+````md
+```powershell console title="Windows PowerShell" wrap=none
+PS C:\> Get-Date
+```
+````
+
+Les options du bloc comprennent `title`, `wrap` (`word`, `character` ou `none`), `noCopy=true` et les couleurs du [composant `ConsoleWindow`](web/src/components/ConsoleWindow/README.md).
+
 ## Démonstrations
 
 - [Gabarit](https://info.cegepmontpetit.ca/depinfo-gabarit/)

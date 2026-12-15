@@ -3,6 +3,7 @@
 import { themes } from "prism-react-renderer";
 
 const siteConfig = require("./config");
+const remarkShortcodes = require("./plugins/remark-shortcodes");
 
 const lightCodeTheme = themes.vsLight;
 const darkCodeTheme = themes.vsDark;
@@ -60,6 +61,7 @@ const config = {
           sidebarPath: require.resolve("./sidebars.js"),
           routeBasePath: "/",
           editUrl: `https://github.com/departement-info-cem/${siteConfig.nomUrl}/tree/main/web`,
+          beforeDefaultRemarkPlugins: [remarkShortcodes],
         },
         theme: {
           customCss: [require.resolve("./src/css/custom.css")],
